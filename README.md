@@ -4,8 +4,11 @@ An AI-powered research assistant that transforms real-estate articles into a sea
 
 Instead of manually searching through multiple articles for a specific rate, date, statistic, or market trend, the application uses **Retrieval-Augmented Generation (RAG)** to retrieve the most relevant information from the provided sources and generate an answer grounded in that content.
 
+#LIVE DEMO
 ---
 [DEMO - Real Estate RAG Assistant.webm](https://github.com/user-attachments/assets/20ad1e2c-def2-403e-9b5f-c78521b3f997)
+
+If active the app can be tested here  - https://real-estate-rag-assistant.streamlit.app/
 
 ## ✨ What It Does
 
